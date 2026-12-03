@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>박선환 | Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=close&amp;display=block">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/preloader.css">
+  <script defer src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script defer src="js/vendor/gsap-3.13.0.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger-3.13.0.min.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="./js/script.js"></script>
+</head>
+<body id="top">
+  <!-- Preloader: Typography → Loading → Flowing Variation → V-shaped reveal -->
+  <div class="loading-screen" role="status" aria-label="포트폴리오 준비 중" hidden>
+    <div class="preloader-surface">
+      <div class="preloader-guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <!-- 1. 글자 전체 폭을 유지하고 clip-path로 타이핑을 표시합니다. -->
+      <div class="preloader-stage preloader-intro" aria-hidden="true">
+        <p class="preloader-subtitle">Beyond with Hawn</p>
+        <p class="preloader-title"><span>PORTFOLIO</span></p>
+        <p class="preloader-concept">Curiosity shapes possibilities.</p>
+        <div class="preloader-palette"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <!-- 2. 숫자와 바는 JavaScript의 동일한 진행률을 공유합니다. -->
+      <div class="preloader-stage preloader-loading" hidden>
+        <p class="preloader-loading-label" aria-hidden="true">LOADING</p>
+        <p class="preloader-percent" aria-hidden="true">0%</p>
+        <div class="preloader-progress" role="progressbar" aria-label="리소스 로딩" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span class="preloader-progress-fill"></span>
+        </div>
+        <div class="preloader-progress-labels" aria-hidden="true"><span>0</span><span>100</span></div>
+      </div>
+      <!-- 3. Figma 원본 16개 면: SVG 크기와 겹침 순서를 보존합니다. -->
+      <div class="preloader-stage preloader-variation" aria-hidden="true" hidden>
+        <div class="preloader-ornament">
+          <img class="preloader-panel" data-panel="16" src="image/preloader/preloader-panel-16.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="15" src="image/preloader/preloader-panel-15.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="14" src="image/preloader/preloader-panel-14.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="13" src="image/preloader/preloader-panel-13.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="12" src="image/preloader/preloader-panel-12.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="11" src="image/preloader/preloader-panel-11.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="10" src="image/preloader/preloader-panel-10.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="9" src="image/preloader/preloader-panel-09.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="8" src="image/preloader/preloader-panel-08.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="7" src="image/preloader/preloader-panel-07.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="6" src="image/preloader/preloader-panel-06.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="5" src="image/preloader/preloader-panel-05.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="4" src="image/preloader/preloader-panel-04.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="3" src="image/preloader/preloader-panel-03.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="2" src="image/preloader/preloader-panel-02.svg" width="1040" height="602" alt="">
+          <img class="preloader-panel" data-panel="1" src="image/preloader/preloader-panel-01.svg" width="1040" height="602" alt="">
+        </div>
+        <p class="preloader-variation-caption">Curiosity shapes possibilities.</p>
+      </div>
+    </div>
+    <!-- 4. 커버에 좌측 중앙부터 V형 틈을 벌려 기존 Hero를 드러냅니다. -->
+    <div class="preloader-cover" aria-hidden="true" hidden>
+      <img src="image/preloader/preloader-cover.svg" width="1440" height="900" alt="">
+    </div>
+  </div>
+  <script src="js/preloader.js"></script>
+
+  <div class="page">
+    <header class="header">
+      <a class="wordmark" href="#top">HAWN</a>
+      <nav aria-label="주 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="portfolio-title" data-reveal-group>
+        <div class="hero-art">
+          <img src="https://cdn.jsdelivr.net/gh/gugu99-seon/hawn@main/2%ED%94%84%EB%A1%9C%ED%95%84/image/backimg6.png" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-copy">
+          <p class="hero-year" data-text-reveal>2026–2027</p>
+          <p class="hero-name" data-text-reveal>PARK SEON HAWN</p>
+          <h1 id="portfolio-title" data-text-reveal>PORTFOLIO</h1>
+          <p class="hero-description" data-text-reveal>일상에 새로운 리듬을 더하는<br>UI/UX · WEB · CONTENT DESIGNER</p>
+        </div>
+        <a class="explore" href="#about">EXPLORE ↓</a>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title" data-reveal-group>
+        <img class="about-ribbon" src="image/figma-img11.png" alt="">
+        <img class="about-arcs" src="image/figma-imgDecorExpandingArcsAbout.svg" alt="">
+        <div class="about-intro">
+          <h2 id="about-title" data-text-reveal>Keep going.</h2>
+          <p class="intro-lead" data-text-reveal>맡은 일에 끝까지 책임을 다하는</p>
+          <p class="intro-name" data-text-reveal>디자이너 <strong>박선환</strong>입니다.</p>
+        </div>
+        <div class="about-details">
+          <figure class="portrait">
+            <img src="image/figma-img.png" alt="박선환 프로필 사진">
+          </figure>
+          <dl class="profile-data">
+            <div><dt>EDUCATION</dt><dd>고등학교 졸업<br>AI 기반 UIUX 웹디자인·웹퍼블리셔 과정</dd></div>
+            <div><dt>CAREER</dt><dd>000 · 2000.0 — 2000.0<br>000 · 2000.0 — 2000.0</dd></div>
+            <div><dt>SKILLS</dt><dd>Figma · Photoshop · Illustrator · InDesign<br>HTML · CSS · JavaScript · PowerPoint</dd></div>
+            <div><dt>CONTACT</dt><dd>EMAIL&nbsp; OOO / PHONE&nbsp; OOO</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <img class="projects-ribbon" src="image/figma-img01LeftGreenRibbon1.png" alt="">
+        <h2 id="projects-title" data-text-reveal>projects</h2>
+        <div class="project-viewport" tabindex="0" role="region" aria-label="프로젝트 목업">
+          <ul class="project-track">
+            <li class="project-card">
+              <div class="back">
+                <button type="button" class="back-btn web-btn">WEPSITE</button>
+                <button type="button" class="back-btn pro-btn">PROCESS</button>
+                <button type="button" class="back-btn pdf-btn">PDF</button>
+              </div>
+              <img class="project-cover" src="image/figma-imgComputerMockup11.png" alt="모니터에 표시된 포트폴리오 표지">
+              <p class="project-status">PORTFOLIO / 진행 중</p>
+              <div class="project-caption"><p>PORTFOLIO DESIGN</p><h3>프로필 디자인</h3></div>
+            </li>
+            <li class="project-card">
+              <div class="back">
+                <button type="button" class="back-btn web-btn">WEPSITE</button>
+                <button type="button" class="back-btn pro-btn">PROCESS</button>
+                <button type="button" class="back-btn pdf-btn">PDF</button>
+              </div>
+              <img class="project-desktop" src="image/figma-imgView11.png" alt="COMMONDEN 데스크톱 브랜딩 목업">
+              <p class="project-status">BRANDING / 진행 중</p>
+              <div class="project-caption"><p>BRANDING</p><h3>COMMONDEN</h3></div>
+            </li>
+            <li class="project-card">
+              <div class="back">
+                <button type="button" class="back-btn web-btn">WEPSITE</button>
+                <button type="button" class="back-btn pro-btn">PROCESS</button>
+                <button type="button" class="back-btn pdf-btn">PDF</button>
+              </div>
+              <img class="project-mobile" src="image/figma-img41.png" alt="COMMONDEN UIUX 목업">
+              <p class="project-status">UIUX / 진행 중</p>
+              <div class="project-caption"><p>UIUX</p><h3>COMMONDEN</h3></div>
+            </li>
+          </ul>
+        </div>
+        <p class="project-hint">← <span id="project-current">01</span> / 03 → <span>SCROLL TO EXPLORE</span></p>
+      </section>
+    </main>
+    <footer class="footer" id="contact" data-reveal-group>
+      <img class="footer-art" src="image/figma-imgFooterBackimg11.png" alt="">
+      <h2 data-text-reveal>STAY CURIOUS.</h2>
+      <p class="footer-message" data-text-reveal>익숙한 길을 벗어나, <span class="footer-emphasis">나만의 길</span>을 그려가다.</p>
+      <p class="footer-contact" data-text-reveal>PARK SEON HAWN · PORTFOLIO <span>CONTACT · OOO / OOO</span></p>
+      <small data-text-reveal>© 2026 PARK SEON HAWN. ALL RIGHTS RESERVED.</small>
+    </footer>
+  </div>
+  <div class="project-popup">
+    <div class="pj-top-box">
+      <button class="popup-img">이미지</button>
+      <button type="button" class="popup-close" aria-label="닫기">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="pj-img-box"></div>
+  </div>
+</body>
+</html>
